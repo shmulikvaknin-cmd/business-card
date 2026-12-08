@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>טחנת האבן — שמוליק וקנין</title>
+    <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="שמוליק וקנין – איש מכירות, טחנת האבן. טלפון 052-4840777">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="שמוליק וקנין · טחנת האבן">
+  <meta property="og:description" content="איש מכירות · טחנת האבן – לחצו לכרטיס הביקור">
+  <meta property="og:image" content="https://shmulikvaknin-cmd.github.io/business-card/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://shmulikvaknin-cmd.github.io/business-card/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; font-family: "Heebo", sans-serif; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #ECE9E2;
+      color: #1E2B2F;
+    }
+    .stage { width: min(760px, calc(100vw - 32px)); text-align: center; }
+    .scene { perspective: 1600px; opacity: 0; animation: arrive 0.9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .card {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 760 / 420;
+      min-height: 360px;
+      transform-style: preserve-3d;
+      transition: transform 0.9s cubic-bezier(.2,.8,.2,1);
+    }
+    .card.is-flipped { transform: rotateY(180deg); }
+    @keyframes arrive { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
+    .face {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(30,43,47,.18);
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+    .front {
+      display: grid;
+      place-items: center;
+      border: 0;
+      padding: 24px;
+      background: #F7F5F0;
+      color: #1E2B2F;
+      font: inherit;
+      cursor: pointer;
+    }
+    .front:focus-visible, .back-button:focus-visible, .contact:focus-visible { outline: 3px solid #D9B26F; outline-offset: 4px; }
+    .front-content { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .mill { display: block; width: 190px; height: 190px; animation: spin 28s linear infinite; }
+    .front:hover .mill { animation-duration: 6s; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .brand { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: .04em; line-height: 1.2; }
+    .prompt { display: flex; align-items: center; gap: 8px; color: #4F5D61; font-size: 15px; font-weight: 500; }
+    .prompt svg { width: 18px; height: 18px; }
+    .back {
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 48px 56px;
+      background: #1E2B2F;
+      color: #fff;
+      text-align: right;
+    }
+    .back-button {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 12px;
+      background: transparent;
+      color: #fff;
+      cursor: pointer;
+    }
+    .back-button svg { width: 20px; height: 20px; }
+    .accent { width: 56px; height: 3px; margin-bottom: 18px; background: #D9B26F; }
+    h1 { margin: 0; font-size: 54px; font-weight: 800; line-height: 1.2; }
+    .role { margin: 8px 0 0; color: #C9D3D6; font-size: 22px; font-weight: 400; }
+    .contacts { display: flex; flex-direction: column; gap: 12px; }
+    .contact {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #fff;
+      font-size: 21px;
+      font-weight: 500;
+      text-decoration: none;
+      direction: rtl;
+      width: fit-content;
+    }
+    .icon-box { flex: 0 0 44px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: rgba(255,255,255,.08); color: #D9B26F; }
+    .icon-box svg { width: 21px; height: 21px; }
+    .hint { margin: 18px 0 0; color: #4F5D61; font-size: 15px; }
+    @media (max-width: 600px) {
+      .card { min-height: 360px; aspect-ratio: 760 / 420; }
+      .front { padding: 16px; }
+      .front-content { gap: 12px; }
+      .mill { width: min(34vw, 150px); height: auto; }
+      .brand { font-size: clamp(25px, 7vw, 34px); }
+      .back { padding: 34px 24px; }
+      .back-button { top: 16px; left: 16px; }
+      .accent { margin-bottom: 12px; }
+      h1 { font-size: clamp(34px, 9vw, 48px); }
+      .role { font-size: clamp(16px, 4.4vw, 20px); }
+      .contacts { gap: 7px; }
+      .contact { gap: 10px; font-size: clamp(16px, 4.5vw, 20px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scene { opacity: 1; animation: none; }
+      .card { transition: none; }
+      .mill, .front:hover .mill { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <div class="scene">
+      <div class="card" id="card">
+        <button class="face front" id="front" type="button" aria-label="סובב את הכרטיס לפרטי הקשר">
+          <span class="front-content">
+            <svg class="mill" width="190" height="190" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#262536"><g transform="rotate(8)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g><g transform="rotate(68)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g><g transform="rotate(128)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g><g transform="rotate(188)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g><g transform="rotate(248)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g><g transform="rotate(308)"><rect x="6" y="-94" width="20" height="80" rx="1"/><rect x="-24" y="-86" width="20" height="44" rx="1"/></g></g></svg>
+            <span class="brand">טחנת האבן</span>
+            <span class="prompt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M19 12a7.5 7.5 0 1 1-2.2-5.3L20 9"/></svg>לחצו לפרטים</span>
+          </span>
+        </button>
+        <section class="face back" id="back" aria-label="פרטי קשר" inert>
+          <button class="back-button" id="backButton" type="button" aria-label="חזרה ללוגו"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5"/><path d="M19 12a7.5 7.5 0 1 1-2.2-5.3L20 9"/></svg></button>
+          <div>
+            <div class="accent"></div>
+            <h1>שמוליק וקנין</h1>
+            <p class="role">איש מכירות · טחנת האבן</p>
+          </div>
+          <div class="contacts">
+            <a class="contact" href="tel:+972524840777"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.9 3.2 2 2 0 0 1 3.9 1h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.8 9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.9 2.6Z"/></svg></span><span dir="ltr">052-4840777</span></a>
+            <a class="contact" href="https://wa.me/972524840777"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7a8.5 8.5 0 1 1 16.3-3.8Z"/><path d="M8.5 8.5c.5 2.2 2.3 4 4.5 4.8l1.2-1.2 2 1c-.2 1.5-1.4 2.2-2.7 2-3.4-.5-6.1-3.2-6.5-6.5-.2-1.3.5-2.5 2-2.7l1 2-1.5.6Z"/></svg></span><span>וואטסאפ</span></a>
+            <a class="contact" href="mailto:shmulikvaknin@gmail.com"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span dir="ltr">shmulikvaknin@gmail.com</span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+    <p class="hint">לחיצה על הכרטיס מסובבת אותו</p>
+  </main>
+  <script>
+    const card = document.getElementById('card');
+    const front = document.getElementById('front');
+    const back = document.getElementById('back');
+    const backButton = document.getElementById('backButton');
+    function setFlipped(flipped) {
+      card.classList.toggle('is-flipped', flipped);
+      front.inert = flipped;
+      back.inert = !flipped;
+    }
+    front.addEventListener('click', () => setFlipped(true));
+    backButton.addEventListener('click', () => setFlipped(false));
+  </script>
+</body>
+</html>
